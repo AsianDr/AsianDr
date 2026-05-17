@@ -67,12 +67,6 @@ distributed architectures.
   requirements engineering, stakeholder interviews, Agile workflows,
   technical documentation
 
-You can also display your favourite tech stack using icons from
-[skillicons.dev](https://skillicons.dev). For example:
-
-```md
-![My Skills](https://skillicons.dev/icons?i=python,aws,git,java,docker,postgres&perline=6)
-```
 
 ## 🧪 Selected Projects
 
@@ -114,17 +108,7 @@ You can also display your favourite tech stack using icons from
   MAE, RMSE and R².
 * **Technologies:** Python, Pandas, scikit‑learn, time‑series modelling
 
-## 📊 GitHub Stats
 
-Want to display your GitHub statistics? You can embed dynamic cards like the
-ones below by referencing the appropriate URL (provided by
-[GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)).
-Replace `AsianDr` with your GitHub username if you fork this.
-
-```md
-![Shampujan's GitHub stats](https://github-readme-stats.vercel.app/api?username=AsianDr&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AsianDr&layout=compact)
-```
 
 ## 📫 Get in Touch
 
