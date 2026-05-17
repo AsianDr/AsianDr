@@ -1,11 +1,3 @@
-`<!--
-This profile README is auto-generated based on the information provided by the user.
-It follows a structure similar to the GitHub profile README of **semikiina**, adapting
-the design and sections to highlight Shampujan’s professional profile. It includes
-personal introduction, skills, experience, education, and selected projects. Feel
-free to customize it further to reflect your interests, goals, and personality.
--->
-
 # Hi there, I'm **Shampujan** 👋
 
 **MSc Human‑Centered AI student**, tinkering with GenAI/RAG systems, cloud‑based
