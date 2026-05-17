@@ -7,9 +7,9 @@ possible. When I’m not coding you can find me exploring new ideas at the
 intersection of humans and AI, or experimenting with multi‑agent systems and
 distributed architectures.
 
-[CV](./Sham_CV___2026__Consulent_relatere_jobs___1_page_.pdf) ·
+
 [LinkedIn](https://www.linkedin.com/in/shampujan-ranganathan/) ·
-[GitHub](https://github.com/AsianDr)
+
 
 ## ✨ About Me
 
