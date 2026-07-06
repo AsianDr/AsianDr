@@ -1,120 +1,78 @@
 # Hi there, I'm **Shampujan** 👋
 
-**MSc Human‑Centered AI student**, tinkering with GenAI/RAG systems, cloud‑based
-applications and data‑driven solutions. I enjoy turning messy requirements
-into elegant software and helping stakeholders understand the art of the
-possible. When I’m not coding you can find me exploring new ideas at the
-intersection of humans and AI, or experimenting with multi‑agent systems and
-distributed architectures.
+MSc Human-Centered AI student at DTU with experience building digital, data-driven, and AI-based solutions from unclear business needs. I work across GenAI/RAG systems, full-stack applications, dashboards, and cloud-backed services, with a strong interest in technology strategy, digital transformation, and business value.
 
+I enjoy turning messy requirements into structured solutions, building practical software, and helping non-technical stakeholders understand how technology can improve decision-making, operations, and user experiences.
 
-[LinkedIn](https://www.linkedin.com/in/shampujan-ranganathan/) ·
-
+[LinkedIn](https://www.linkedin.com/in/shampujan-ranganathan/)
 
 ## ✨ About Me
 
-* Currently pursuing a **MSc in Human‑Centered Artificial Intelligence** at
-  **Technical University of Denmark (DTU)** (Aug 2025 – Jun 2027). My studies
-  focus on machine learning, multi‑agent systems, MLOps and change
-  management.
-* **Building GenAI/RAG and data‑driven systems** from requirements gathering
-  through implementation and evaluation. I enjoy solving ambiguous problems
-  and delivering solutions that make life easier for real users.
-* **Open to roles** in IT consultancy, full‑stack engineering and AI
-  research. I thrive in environments where I can collaborate with
-  stakeholders, structure problems, and deliver hands‑on technical value.
+* Currently pursuing an **MSc in Human-Centered Artificial Intelligence** at **Technical University of Denmark (DTU)**.
+* Admitted to the **Minor in Digital Business Development** at **Copenhagen Business School (CBS)** for Autumn 2026.
+* Interested in the intersection of **AI, digital transformation, technology consulting, and business development**.
+* Experienced in stakeholder interviews, requirements engineering, full-stack development, GenAI/RAG systems, dashboards, and cloud-based services.
+* Open to roles in **technology consulting, AI/data, full-stack development, and digital transformation**.
 
 ## 💼 Experience
 
-### Application Developer @ Byensrengøring ApS  
-*Sep 2025 – Present, Denmark*
+### Application Developer @ Byensrengøring ApS  
+*Sep 2025 – Present, Denmark*
 
-* Conducted more than five stakeholder interviews with the CEO and field staff
-  to translate operational needs into product requirements for a rotating
-  workforce of twenty people.
-* Designed and deployed two full‑stack applications: a manager dashboard and
-  a worker app enabling real‑time task assignment, time logging and
-  job‑site visibility.
-* Built a data‑driven efficiency scoring framework using features such as
-  completion time, punctuality, geolocation validation and worker‑note
-  analysis; this improved transparency and reduced manual reporting.
-* Implemented SQL dashboards, AWS‑backed services and lightweight NLP for
-  geolocation verification and operational metrics.
-
-### Service & Assistance Roles  
-*Jan 2020 – Sep 2025*
-
-* Coordinated daily operations, trained new team members and maintained
-  reliable workflows in fast‑paced service environments. These roles honed my
-  communication skills and ability to adapt quickly to changing
-  requirements.
+* Conducted stakeholder interviews with management and field staff, translating operational challenges into product requirements for a 20+ person workforce.
+* Designed and deployed 2 full-stack applications: a manager dashboard and worker app, improving task assignment, time logging, operational visibility, and reporting.
+* Built AWS-backed services, SQL dashboards, and a data-driven efficiency scoring model using 10+ operational features such as completion time, punctuality, geolocation validation, and worker notes.
 
 ## 🎓 Education
 
-### Technical University of Denmark (DTU), Lyngby, Denmark
+### MSc in Human-Centered Artificial Intelligence  
+**Technical University of Denmark (DTU)** | Aug 2025 – Jun 2027  
+Relevant coursework: Machine Learning, AI & Multi-Agent Systems, MLOps, Management of Organizational Change
 
-* **MSc in Human‑Centered Artificial Intelligence** (Aug 2025 – Jun 2027)
-* Relevant coursework: Machine Learning, AI & Multi‑Agent Systems, MLOps,
-  Management of Organisational Change
+### Minor in Digital Business Development  
+**Copenhagen Business School (CBS)** | Admitted, Autumn 2026  
+Master-level minor focused on digital business models, IT management, AI-driven ventures, and digital business design.
+
+### BSc in General Engineering, Cyber Systems  
+**Technical University of Denmark (DTU)** | Aug 2022 – Jun 2025  
+Bachelor thesis: Distributed RAG-based knowledge assistant with 70–75% lower latency than centralized processing.
 
 ## 🛠️ Skills
 
-* **AI & Data:** RAG, large‑language‑model integration, vector search,
-  NLP, PyTorch, TensorFlow, scikit‑learn, Pandas, NumPy
-* **Cloud & Engineering:** AWS, Firebase Firestore, distributed systems,
-  multi‑agent systems, testing, debugging, performance optimisation
-* **Programming & Delivery:** Python, SQL, Java, C, Git/GitHub, Docker,
-  requirements engineering, stakeholder interviews, Agile workflows,
-  technical documentation
-
+**Technology & Data:** Python, SQL, AWS, Firebase, REST APIs, Git, Docker, Power BI, Power Query, DAX  
+**AI & Analytics:** RAG, GenAI pipelines, LLM integration, vector search, NLP, data modelling, KPI reporting  
+**Business & Delivery:** Stakeholder interviews, requirements engineering, structured problem solving, agile workflows, technical documentation  
+**Languages:** Danish native, English fluent, Tamil native
 
 ## 🧪 Selected Projects
 
 ### Distributed AI Knowledge Assistant  
-**Bachelor thesis / AI system**
+**Bachelor Thesis / GenAI System**
 
-* Designed a distributed retrieval‑augmented generation (RAG) knowledge
-  assistant across five parallel inference nodes, reducing end‑to‑end query
-  latency by **70 – 75 %** compared to a centralised implementation.
-* Built an end‑to‑end GenAI pipeline: query embedding → distributed vector
-  retrieval → on‑device LLM inference → response aggregation.
-* Implemented cosine‑similarity vector search with top‑*k* retrieval over
-  thousands of embedded document segments.
-* **Technologies:** Python, Firebase Firestore, SentenceTransformers,
-  vector search, on‑device LLMs, RAG
+* Designed a distributed RAG-based assistant across 5 parallel inference nodes, reducing end-to-end query latency by 70–75% compared to centralized processing.
+* Structured the full solution from problem definition to technical design, including embedding strategy, retrieval logic, aggregation flow, and evaluation setup.
+* Benchmarked system configurations and translated results into evidence-based recommendations for future deployment.
+* **Technologies:** Python, Firebase Firestore, SentenceTransformers, vector search, RAG
 
-### Multi‑Agent Path Solver  
-**AI & Multi‑Agent Systems project**
+### Multi-Agent Path Solver  
+**AI & Multi-Agent Systems Project**
 
-* Built a decentralised multi‑agent planning system for a constrained
-  pathfinding and box‑pushing domain, solving **32 / 47 benchmark levels**
-  within strict runtime limits.
-* Combined A* search, space‑time reservations, Conflict‑Based Search,
-  Hungarian task allocation, breadth‑first heuristics and priority‑based
-  planning to manage cooperation and conflict resolution.
-* Optimised search using Zobrist hashing, deadlock recovery and plan
-  parallelisation to reduce redundant actions.
-* **Technologies:** Python, A* search, CBS, graph algorithms, multi‑agent
-  systems
+* Developed a planning system for coordinating multiple agents under strict runtime constraints.
+* Solved 32/47 benchmark levels using structured decomposition, search methods, and graph-based reasoning.
+* Applied CBS, A* search, Hungarian task allocation, and trade-off analysis to balance solution quality, speed, and complexity.
+* **Technologies:** Python, A* Search, Conflict-Based Search, graph algorithms, multi-agent systems
 
-### Electricity Price Forecasting & MLOps Pipeline  
-**Machine Learning project**
+### Power BI Reporting & Business Insights Dashboard  
+**Business Intelligence Project**
 
-* Developed an end‑to‑end pipeline for forecasting electricity prices,
-  including data preprocessing, feature engineering, model training and
-  evaluation.
-* Engineered time‑series features such as lagged values, rolling
-  statistics and seasonal indicators; evaluated models using metrics like
-  MAE, RMSE and R².
-* **Technologies:** Python, Pandas, scikit‑learn, time‑series modelling
-
-
+* Built an executive Power BI dashboard using operational and market data across 4 markets and 8 years of historical data.
+* Automated KPI reporting with Power Query and DAX to compare trends, performance, and market behaviour.
+* Designed visuals for non-technical decision-makers, turning complex data into clear business insights.
+* **Technologies:** Power BI, Power Query, DAX, KPI reporting, data visualisation
 
 ## 📫 Get in Touch
 
-* 📧 **Email:** feel free to reach out via [LinkedIn](https://www.linkedin.com/in/shampujan-ranganathan/) – I enjoy
-  discussing projects, collaboration opportunities and cool AI ideas.
-* 📍 **Location:** Kongens Lyngby, Denmark
+* **LinkedIn:** [linkedin.com/in/shampujan-ranganathan](https://www.linkedin.com/in/shampujan-ranganathan/)
+* **Location:** Kongens Lyngby, Denmark
 
-Thanks for visiting my profile! 🙌
-
+Thanks for visiting my profile.
